@@ -1,0 +1,8 @@
+Produce a prompt to create a mock-up of a personal productivity dashboard. /
+The dashboard will take the form of a visually appealing 1920x1200 webp image. /
+The productivity dashboard will be in landscape, with the rows being 'lanes' for each task/project. /
+The tasks/projects will include: AI (with tasks 'LumoDesktop' and 'PC case'), Vinted (with the task 're-post items'), /
+Art (with 'Post False colour man' and 'finish Woman 2025'), Drums ('learn first song'), Writing ('2nd substack longform; /
+create a habit'), House ('Liv's bed').  Output will be a webp image called new.webp (overwriting the existing new.webp if /
+required) in  /home/embryo/kiosk-images. Then backup the existing kiosk.webp file and rename new.webp to kiosk.webp, /
+making the file permissions of the new kiosk.webp the same as the previous kiosk.webp file.
